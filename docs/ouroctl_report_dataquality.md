@@ -67,8 +67,8 @@ ouroctl report dataquality [flags]
 ### Options
 
 ```
-  -g, --device-group string   Device group to filter the report
-  -m, --devices strings       Comma-separated list of devices to include in the report
+  -g, --device-group string   Device group whose devices to include, with the --devices
+  -m, --devices strings       Devices to include (comma-separated names), with the --device-group's; a name not found fails the report
   -d, --fields strings        Comma-separated list of fields to include in the report
   -f, --file string           File name to save the report (required for non-console output)
   -F, --from string           Start date for the report [yyyy-mm-ddTHH:MM:SS]

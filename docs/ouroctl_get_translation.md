@@ -13,14 +13,14 @@ ouroctl get translation [flags]
 ### Examples
 
 ```
-  ouroctl get translation
+  ouroctl get translation --ietf cs-CZ,de-DE
 ```
 
 ### Options
 
 ```
   -h, --help[=true|false]   help for translation
-  -i, --ietf stringArray    IETF language tag(s) for the translation to retrieve, e.g., 'pl-PL', 'de-DE'. Can be specified multiple times.
+  -i, --ietf strings        IETF language tag(s) for the translation to retrieve, comma-separated or the flag repeated, e.g. 'pl-PL,de-DE'; not en-US, the default language
 ```
 
 ### Options inherited from parent commands

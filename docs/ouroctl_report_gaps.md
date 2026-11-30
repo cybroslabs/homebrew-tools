@@ -32,8 +32,8 @@ ouroctl report gaps [flags]
 ### Options
 
 ```
-  -g, --device-group string   Device group name to filter by
-  -m, --devices strings       Specific devices to include (comma-separated names)
+  -g, --device-group string   Device group whose devices to include, with the --devices
+  -m, --devices strings       Devices to include (comma-separated names), with the --device-group's; a name not found fails the report
   -d, --fields strings        Custom fields to include from device metadata
   -f, --file string           Output file path (required for non-console formats)
   -F, --from string           Start date/time in format: YYYY-MM-DDTHH:MM:SS
