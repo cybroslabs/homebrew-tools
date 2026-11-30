@@ -2,6 +2,10 @@
 
 All notable changes to ouroctl will be documented in this file.
 
+## [v2.18.41] - 2026-11-30
+
+Released version v2.18.41 of ouroctl.
+
 ## [v2.18.40] - 2026-11-30
 
 Released version v2.18.40 of ouroctl.
