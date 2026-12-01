@@ -8,25 +8,25 @@ cask "ouroctl" do
     end
   end
 
-  version "ouroctl-v2.18.44"
+  version "ouroctl-v2.18.45"
 
   on_macos do
     on_arm do
-      sha256 "5b14f79cc2d048666c2e4967c710623b69becdf0e477bca5f8d27b28e17c6e7e"
+      sha256 "bcba3070b4741e24e11def0b0e638e69998014ad08d5beff19a9a821273afe24"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/ouroctl_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "3c719d75622cd63cd10a9e59ff02bdd68d00962de929324f9c8e6a3dbbf5c4b2"
+      sha256 "dc6dcb247355474bfca904fbff8dd72baddf0049a6bc609ad6eb4edb83f26d14"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/ouroctl_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "d3b214b19fc0e0ab365cb26541b9c92c898ac9528762862cda8124088883a74f"
+      sha256 "7afd4e7c79f6474cf9ad38fa7a6b83ef2ee74f0535ee2a2a59fef82c3e4dccf5"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/ouroctl_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "6ec1206e86f82507b1e56f48726b57daa17d298717200d847697d9d7050fc1c9"
+      sha256 "39596c4dc0377788923dcfce370941630c221d3639e752cb7ffbeb250b493e0a"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/ouroctl_Linux_x86_64.tar.gz"
     end
   end
