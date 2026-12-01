@@ -4,7 +4,7 @@ Apply business object component types from JSON file
 
 ### Synopsis
 
-Apply business object component types from a JSON file to create or update.
+Apply business object component types from a JSON file to create or update. Types are matched by their key, so a type renamed in the file is updated (with --replace) rather than created again.
 
 ```
 ouroctl apply business-object-component-types [flags]
