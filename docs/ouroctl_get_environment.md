@@ -20,8 +20,11 @@ Secured values (passwords and other attributes marked secured) are never written
 With --include-secrets DIR they are written to DIR/env.secrets.yaml instead, and every key of
 the crypto store (device and communication unit keys of any type, private keys and certificates
 included) to DIR/crypto-store.json, which 'apply environment --crypto-store' restores. The device
-AKs, EKs and passwords are also written to DIR/crypto-<DRIVER>.json in the format 'apply secrets'
-reads. All are created readable by the owner only, and existing files are not replaced without --force.
+AKs, EKs and passwords are also written, one file per device type, to DIR/crypto-<DEVICE TYPE>.json
+in the format 'apply secrets' reads, with the characters a file name cannot hold replaced by '_':
+crypto-dom_com.landisgyr_E450.json for dom:com.landisgyr/E450. The export logs the device type
+of each file, which 'apply secrets --device-type' takes. All are created readable by the owner
+only, and existing files are not replaced without --force.
 
 ```
 ouroctl get environment [flags]

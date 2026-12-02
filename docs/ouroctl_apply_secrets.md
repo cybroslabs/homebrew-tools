@@ -4,9 +4,12 @@ Apply secrets from JSON file
 
 ### Synopsis
 
-Apply secrets to devices from a JSON file for a specific driver type. Each unit gives a
+Apply secrets to devices from a JSON file, filed under one device type. Each unit gives a
 meter's serial number and numeric access level (logical) with its AK and EK (base64), its LLS
-password (password, as text), or both.
+password (password, as text), or both. The keys are filed with their length, 128 or 256 bits.
+
+The device type is the meter model the platform files the secrets under, as the drivers declare
+it: dom:com.landisgyr/E450, or generic:CYBROSLABS_GENERIC_DLMS_LN for a generic driver.
 
 ```
 ouroctl apply secrets [flags]
@@ -15,14 +18,14 @@ ouroctl apply secrets [flags]
 ### Examples
 
 ```
-  # Apply secrets for DLMS driver
-  ouroctl apply secrets --file units.json --driver-type CYBROSLABS_DLMS_LN
+  # Apply the secrets of Landis+Gyr E450 meters
+  ouroctl apply secrets --file units.json --device-type dom:com.landisgyr/E450
 ```
 
 ### Options
 
 ```
-  -d, --driver-type string   Type of the driver to which the secrets will be applied
+      --device-type string   Device type the secrets are filed under, dom:com.landisgyr/E450 say
   -f, --file string          Path to the secrets file to apply
   -h, --help[=true|false]    help for secrets
 ```
