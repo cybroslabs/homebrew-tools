@@ -4,7 +4,7 @@ Apply screen configurations from JSON file
 
 ### Synopsis
 
-Apply UI screen configurations from a JSON file to customize the OuroPlatform interface.
+Apply UI screen configurations from a JSON file to customize the OuroPlatform interface. The file is one document and replaces the target's whole; a target that already has screen configs keeps them unless --replace is given.
 
 ```
 ouroctl apply screen-configs [flags]
@@ -13,15 +13,19 @@ ouroctl apply screen-configs [flags]
 ### Examples
 
 ```
-  # Apply screen configs from a json file
+  # Apply screen configs to a target that has none
   ouroctl apply screen-configs --file screen-configs.json
+
+  # Replace the screen configs the target has
+  ouroctl apply screen-configs --file screen-configs.json --replace
 ```
 
 ### Options
 
 ```
-  -f, --file string         Path to the template file to apply
-  -h, --help[=true|false]   help for screen-configs
+  -f, --file string            Path to the template file to apply
+  -h, --help[=true|false]      help for screen-configs
+  -r, --replace[=true|false]   Replace the screen configs the target has (default: only set them on a target without any)
 ```
 
 ### Options inherited from parent commands
