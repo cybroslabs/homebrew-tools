@@ -5,8 +5,13 @@ Restore the device configuration of an environment from YAML
 ### Synopsis
 
 Applies a file written by 'get environment': every object the target lacks is created and
-every object that differs is updated, matched by name. Nothing is ever deleted, and applying
-the same file again changes nothing. There is no --replace: existing objects are always updated.
+every object that differs is updated, matched by name. No object is ever deleted, and applying
+the same file again changes nothing. Existing objects are always updated.
+
+A device's links and a static device group's members are only added: those the file does not
+list are kept, and the summary says so. With --replace the file is the whole truth for them, and
+those it does not list are removed; a dry run reports them. A group whose listed members do not
+all resolve has none removed. --replace never removes a communication unit or any other object.
 
 Before anything is written, the zones and drivers the file names are checked, and so are the
 communication buses and modem pools it names but does not apply itself (not in the file, or
@@ -35,6 +40,9 @@ ouroctl apply environment [flags]
   # Apply it
   ouroctl apply environment --file environment.yaml
 
+  # Apply it, removing device links and group members the file does not list
+  ouroctl apply environment --file environment.yaml --replace --dry-run
+
   # Apply only the devices, four at a time
   ouroctl apply environment --file environment.yaml --only devices --parallel 4
 
@@ -51,6 +59,7 @@ ouroctl apply environment [flags]
   -h, --help[=true|false]      help for environment
       --only string            Comma-separated kinds to apply: fieldDescriptors, registers, variables, templates, buses, pools, modems, cus, devices, groups (default: all)
       --parallel int           Concurrent writes for communication units and devices (1-16) (default 1)
+      --replace[=true|false]   Remove the device links and static group members the file does not list
       --secrets string         Secrets file written by 'get environment --include-secrets'
 ```
 
