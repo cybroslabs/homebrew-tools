@@ -4,7 +4,10 @@ Delete objects using Excel template
 
 ### Synopsis
 
-Delete objects from the system using an Excel template that lists the objects to remove by name or ID.
+Delete objects from the system using an Excel template that lists the objects to remove by name.
+The template must list objects of the type --object-type names; one made for another type is refused.
+Each row is given its result in the column next to the name. With --dry-run nothing is deleted, and
+each row found is marked Would delete.
 
 ```
 ouroctl delete template [flags]
@@ -15,6 +18,7 @@ ouroctl delete template [flags]
 ```
   # Delete objects using a template
   ouroctl delete template --object-type DEVICE --file ./DEVICE_delete_template.xlsx
+  ouroctl delete template --object-type DEVICE --file ./DEVICE_delete_template.xlsx --dry-run
   ouroctl delete template --object-type DEVICE_GROUP --file ./DEVICE_GROUP_delete_template.xlsx
   ouroctl delete template --object-type COMMUNICATION_UNIT --file ./COMMUNICATION_UNIT_delete_template.xlsx
   ouroctl delete template --object-type DEVICE_CONFIGURATION_TEMPLATE --file ./DEVICE_CONFIGURATION_TEMPLATE_delete_template.xlsx
@@ -26,9 +30,10 @@ ouroctl delete template [flags]
 ### Options
 
 ```
-  -f, --file string          Path to Excel template file containing objects to delete
-  -h, --help[=true|false]    help for template
-  -o, --object-type string   Type of the objects to delete: COMMUNICATION_UNIT, DEVICE, DEVICE_CONFIGURATION_REGISTER, DEVICE_CONFIGURATION_TEMPLATE, DEVICE_GROUP, VARIABLE
+      --dry-run[=true|false]   Find the objects and mark the rows without deleting anything
+  -f, --file string            Path to Excel template file containing objects to delete
+  -h, --help[=true|false]      help for template
+  -o, --object-type string     Type of the objects to delete: COMMUNICATION_UNIT, DEVICE, DEVICE_CONFIGURATION_REGISTER, DEVICE_CONFIGURATION_TEMPLATE, DEVICE_GROUP, VARIABLE
 ```
 
 ### Options inherited from parent commands

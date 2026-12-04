@@ -39,7 +39,7 @@ ouroctl report devcommunitchanges [flags]
   -F, --from string           Start date/time in format: YYYY-MM-DDTHH:MM:SS
   -h, --help[=true|false]     help for devcommunitchanges
   -o, --output string         Output format: console, json, csv, xlsx (default "console")
-      --timezone string       Timezone for date/time interpretation (default: Europe/Prague) (default "Europe/Prague")
+      --timezone string       Timezone --from and --to are read in, and the times of an xlsx report are shown in; csv, json and console show UTC (default "Europe/Prague")
   -T, --to string             End date/time in format: YYYY-MM-DDTHH:MM:SS
 ```
 

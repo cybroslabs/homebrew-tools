@@ -75,7 +75,7 @@ ouroctl report dataquality [flags]
   -h, --help[=true|false]     help for dataquality
   -o, --output string         Output type for the report (console, json, csv, xlsx) (default "console")
   -s, --status strings        Comma-separated status masks (decimal or hexadecimal, e.g. 0x1,0x4) of readout to include in the 'dataquality' report
-      --timezone string       Timezone for the report (default "Europe/Prague")
+      --timezone string       Timezone --from and --to are read in, and the times of an xlsx report are shown in; csv, json and console show UTC (default "Europe/Prague")
   -T, --to string             End date for the report [yyyy-mm-ddTHH:MM:SS]
 ```
 

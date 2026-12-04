@@ -11,7 +11,8 @@ the same file again changes nothing. There is no --replace: existing objects are
 Before anything is written, the zones and drivers the file names are checked, and so are the
 communication buses and modem pools it names but does not apply itself (not in the file, or
 left out by --only); if any is missing from the target, nothing is applied. An object that fails is reported and
-the rest continue; objects that refer to it fail with the reason.
+the rest continue; objects that refer to it fail with the reason. A missing permission or login stops the
+import at the object it refused.
 
 Secured values are not in the file. Objects that already exist keep theirs; objects created from
 the file are created without them, unless the secrets file written by
