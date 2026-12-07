@@ -2,6 +2,10 @@
 
 All notable changes to ouroctl will be documented in this file.
 
+## [v3.2.2] - 2026-12-07
+
+Released version v3.2.2 of ouroctl.
+
 ## [v0.0.17] - 2026-12-07
 
 Released version v0.0.17 of openxml-embedded-extractor.
