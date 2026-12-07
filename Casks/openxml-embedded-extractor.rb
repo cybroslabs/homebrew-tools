@@ -8,25 +8,25 @@ cask "openxml-embedded-extractor" do
     end
   end
 
-  version "openxml-embedded-extractor-v0.0.16"
+  version "openxml-embedded-extractor-v0.0.17"
 
   on_macos do
     on_arm do
-      sha256 "d1d13dbcdf9b376a2d88b8caafb6afb56a7dea3cb1bd6885f90fb698cb44fdc8"
+      sha256 "bdfd896db02a1f9a7a6ea2e65de171f132e6c69bc2e474eb1e126f986103647f"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/openxml-embedded-extractor_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "192dd86240c5a5b09f366bf1d547bb9569188fd1f0bc3428f23a797947a2aa85"
+      sha256 "fdb37770cf747d719e8a288ce3eaa3a6a09be23801ff8a0e6a615708408a8cea"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/openxml-embedded-extractor_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "f62f934a0eb282a6fef62fd49554bd1b02198a04464a87d2dac0a208e08aef37"
+      sha256 "cea47efb367a354250600d724051ebc791508fc52cd6064388532561ce612ba8"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/openxml-embedded-extractor_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "10fef381736b28c80c6d08d6aff828809a67fb6ba3dc206b2fdbf72f54c2f9dc"
+      sha256 "f6be5bb7b035ef1862ba7c4351f6032d74e77530949ad3421ef80de1484f9acc"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/openxml-embedded-extractor_Linux_x86_64.tar.gz"
     end
   end
