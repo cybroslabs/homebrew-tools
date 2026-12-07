@@ -17,6 +17,9 @@ Status bits:
 0x0000000000000100 - Billing Period Reset
 0x0000000000000200 - Parametrization Changed
 0x0000000000000400 - Counter Overflow
+0x0000000000000800 - Uncertain
+0x0000000000001000 - Substituted At Source
+0x0000000000002000 - Blocked
 0x0000000000010000 - User Value
 0x0000000000020000 - Imported Value
 0x0000000000040000 - Estimated Value
