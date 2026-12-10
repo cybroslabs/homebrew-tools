@@ -8,25 +8,25 @@ cask "kubectl-omq" do
     end
   end
 
-  version "omqctl-v0.8.10"
+  version "omqctl-v0.8.11"
 
   on_macos do
     on_arm do
-      sha256 "2d5ccd3b07dcb4592a7bf2cab97508c6da9b40c224ae7d64dc8c4333732ee6e7"
+      sha256 "8159a49ac55207330de955671148c3f4c39d0fb02a94004747066907bfd90c42"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/kubectl-omq_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "747174956a655d3bfcca068ce4e59dc938132f91e18917594b3267e6b92b5975"
+      sha256 "ee3cc83a3d54a1f4493ef4b4865b455e208a818a6af9b97ec16ef635a687630b"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/kubectl-omq_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "478d352a29569e838e993b9702b890fa7892aef35e3d5816d9a737fec5a5fe55"
+      sha256 "5032cfda46fb0a92daf79753355c01b4da443d8784bb5ecc39d272c0b509547a"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/kubectl-omq_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "44221312cdcf8afba2ed65ca293fceed9793433985aa43d3fd93ca54c5b54482"
+      sha256 "14c247e8a9a3f50a85a1889b2db9f9320a43da841cba79bb42bf5e308492cc51"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/kubectl-omq_Linux_x86_64.tar.gz"
     end
   end
