@@ -8,25 +8,25 @@ cask "omqctl" do
     end
   end
 
-  version "omqctl-v0.8.11"
+  version "omqctl-v0.8.12"
 
   on_macos do
     on_arm do
-      sha256 "d2b6b1063fb7bc210102781400d83fccf40a0f300dfbe51045b38d7319e35f18"
+      sha256 "6195a24a0b7ebb4e963ffe0e5c9be15105c8b9710a74ec2c19c5ded6547ae1cc"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/omqctl_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "9d071a99c405ef4b424bbeb6ee1aeb59f6c491e3241951029d7b1e6cb0bc191a"
+      sha256 "f21dce938472adf94d8528f37289dc45bd920688d95085340c9963eb7f8cab03"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/omqctl_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "13a4a72331ef84d4a08e7ee78f7d40c55361924cbd18438a7d6f010bd8673602"
+      sha256 "82aee24945018e2e6ca96d706061ced16464374e2b47a564c12a0db282ee26fe"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/omqctl_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "05960ef6529a9c6f9cbae870b9e3f314b6fe9bebe2b903f49180fac1221ebc26"
+      sha256 "df58fc84aa07c3ecd318f7562c6af2021a7d67cdd01963086e7b47829493bc08"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/omqctl_Linux_x86_64.tar.gz"
     end
   end
