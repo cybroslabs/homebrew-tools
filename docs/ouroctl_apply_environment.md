@@ -13,6 +13,10 @@ list are kept, and the summary says so. With --replace the file is the whole tru
 those it does not list are removed; a dry run reports them. A group whose listed members do not
 all resolve has none removed. --replace never removes a communication unit or any other object.
 
+An OuroEdge box belongs to one environment, so the box a communication unit of the file names is
+not applied, and the summary says so; --edge-boxes applies it, to restore an environment into itself.
+A unit the file gives no box keeps the one the target holds.
+
 Before anything is written, the zones and drivers the file names are checked, and so are the
 communication buses and modem pools it names but does not apply itself (not in the file, or
 left out by --only); if any is missing from the target, nothing is applied. An object that fails is reported and
@@ -53,14 +57,15 @@ ouroctl apply environment [flags]
 ### Options
 
 ```
-      --crypto-store string    Crypto store file (crypto-store.json) written by 'get environment --include-secrets'
-      --dry-run[=true|false]   Show what would change without writing anything
-  -f, --file string            Path to the environment file to apply
-  -h, --help[=true|false]      help for environment
-      --only string            Comma-separated kinds to apply: fieldDescriptors, registers, variables, templates, buses, pools, modems, cus, devices, groups (default: all)
-      --parallel int           Concurrent writes for communication units and devices (1-16) (default 1)
-      --replace[=true|false]   Remove the device links and static group members the file does not list
-      --secrets string         Secrets file written by 'get environment --include-secrets'
+      --crypto-store string       Crypto store file (crypto-store.json) written by 'get environment --include-secrets'
+      --dry-run[=true|false]      Show what would change without writing anything
+      --edge-boxes[=true|false]   Apply the OuroEdge boxes the file's communication units name
+  -f, --file string               Path to the environment file to apply
+  -h, --help[=true|false]         help for environment
+      --only string               Comma-separated kinds to apply: fieldDescriptors, registers, variables, templates, buses, pools, modems, cus, devices, groups (default: all)
+      --parallel int              Concurrent writes for communication units and devices (1-16) (default 1)
+      --replace[=true|false]      Remove the device links and static group members the file does not list
+      --secrets string            Secrets file written by 'get environment --include-secrets'
 ```
 
 ### Options inherited from parent commands
