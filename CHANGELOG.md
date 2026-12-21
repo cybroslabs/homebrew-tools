@@ -2,6 +2,10 @@
 
 All notable changes to ouroctl will be documented in this file.
 
+## [v3.2.13] - 2026-12-21
+
+Released version v3.2.13 of ouroctl.
+
 ## [v0.8.17] - 2026-12-19
 
 Released version v0.8.17 of omqctl and kubectl-omq.
