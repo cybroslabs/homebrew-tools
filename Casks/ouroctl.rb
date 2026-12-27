@@ -8,25 +8,25 @@ cask "ouroctl" do
     end
   end
 
-  version "ouroctl-v3.2.16"
+  version "ouroctl-v3.2.17"
 
   on_macos do
     on_arm do
-      sha256 "3c58468cab87ffa8b6144eee678ed58b9a5d4896236551531431b219ada3d896"
+      sha256 "a2909135da445428ce5bffdcff1a0420af336b4e2409323f76c4afef0390e47f"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/ouroctl_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "2b42f26cbd6b59f98ed09b1469794610ad657fd7c0ae167b34cb3d13922501d3"
+      sha256 "a44a6f2cf54f327f5d6f89a5377767d3d88d9777479e04e6be37d303ac95a69c"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/ouroctl_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "cd05adf6059fd7658fc0a265a7972b49951b99948d7c6253180777d24021f329"
+      sha256 "f9f00f0225afa38ccbcdcaa4fee23855a7044a01b8c8a4beed41d30321f2322f"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/ouroctl_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "8bb2e47aa898354ae16d9c036f69e2735fa171f0b5fa95413f89c5f5de17bb7f"
+      sha256 "0478d0528779da0bb54736b2682e6bf2263822b20dda29e74b28b0b7c487103d"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/ouroctl_Linux_x86_64.tar.gz"
     end
   end
@@ -104,7 +104,7 @@ cask "ouroctl" do
 
   zap :not_required
 
-  caveats <<~EOS
+  caveats <<~'EOS'
     The ouroctl tool is used to control the OuroPlatform deployments.
   EOS
 end
