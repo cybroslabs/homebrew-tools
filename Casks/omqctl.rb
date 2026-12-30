@@ -8,25 +8,25 @@ cask "omqctl" do
     end
   end
 
-  version "omqctl-v0.8.17"
+  version "omqctl-v0.8.18"
 
   on_macos do
     on_arm do
-      sha256 "dbc14a55e1df8e2d5821975e0084b9a1e0bc5d5864154cd1935fd1ff04cc6387"
+      sha256 "54cee3f611f169cc11979342c8560f8b150ae214c8e62cef90f30dae6077acc1"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/omqctl_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "86ec6b506984d0d9fe3a2cde384728b211708b56282f0b94d9c30fd69bd6bb25"
+      sha256 "ba6d9d670bd8964ba91211ef9f0f8f91672c7ce296fd3066ad22773d1f073c8b"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/omqctl_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "b90b35c579728ce10c17168f120fd8996e90e680a2ecb7ecb33a338ce6ba6f58"
+      sha256 "28a7eb91d9b4653ddd102b540c2d1705a8d023e112c3e3064cb3fb5886bc04f4"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/omqctl_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "9b5ebac8995fe63fb582e577c02be6e8247f4cb2b502c8d2c82f07c7d5606adf"
+      sha256 "dc8b94b80eadcc7f96bd567dc9fbed3a542e8f7027ecc1a6f8efdb7de2365897"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/omqctl_Linux_x86_64.tar.gz"
     end
   end
@@ -81,7 +81,7 @@ cask "omqctl" do
 
   zap :not_required
 
-  caveats <<~EOS
+  caveats <<~'EOS'
     The omqctl tool is used to control the OctopusMQ deployments.
   EOS
 end
