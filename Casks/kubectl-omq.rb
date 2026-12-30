@@ -8,25 +8,25 @@ cask "kubectl-omq" do
     end
   end
 
-  version "omqctl-v0.8.17"
+  version "omqctl-v0.8.18"
 
   on_macos do
     on_arm do
-      sha256 "04bc77a59da8a8be9a14e26fc191f4522c227469b6419e1e1691a4c31a8b1b2a"
+      sha256 "22d0ef5bc4bceadcfbe4cd6ed851807358e8cdb023844432db3ccec4cd832ae1"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/kubectl-omq_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "113e74e16e982f119aad4326a27e1dc74dc53f019e98d850d0472d9a5e27934a"
+      sha256 "3d4eb5782568e898897c79e7ef20caeaa8884e3d7041fa2104db674886b056ee"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/kubectl-omq_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "f5dca1a4b1f00546eebc30a27a2e18c66fa83a4a35321cd9f0914cad37907a35"
+      sha256 "26d584fadfd222c7530d2592b0a013e74275e402bf753c12a5941b9a6b1ef8f0"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/kubectl-omq_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "8d91bf50862b3776bc69dd27d84dc72c3bef01f8e267c808e3b04107c3aa0780"
+      sha256 "5bf0e28f4887e3609e7eecc686fdc2f6edd4255c31583e79c78937e0d426f720"
       url "https://github.com/cybroslabs/homebrew-tools/releases/download/#{version}/kubectl-omq_Linux_x86_64.tar.gz"
     end
   end
@@ -78,7 +78,7 @@ cask "kubectl-omq" do
 
   zap :not_required
 
-  caveats <<~EOS
+  caveats <<~'EOS'
     kubectl-omq is a kubectl plugin: run it as 'kubectl omq'. It reaches OctopusMQ clusters through the current kube context; the kube user needs get and list on statefulsets and pods, and create on pods/portforward.
   EOS
 end
